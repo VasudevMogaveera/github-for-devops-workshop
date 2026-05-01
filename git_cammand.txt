@@ -1,0 +1,9 @@
+python testing.py                                                                                                                                                         
+git statud                                                                                                                                                                
+git status                                                                                                                                                                
+git restore testing.py                                                                                                                                                    
+rm testing.py                                                                                                                                                             
+git restore testing.py                                                                                                                                                    
+git status                                                                                                                                                                
+git restore .git                                                                                                                                                          
+git init
